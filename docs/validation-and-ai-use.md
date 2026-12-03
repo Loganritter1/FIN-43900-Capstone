@@ -54,9 +54,9 @@ The following cannot be generated after the fact. Before the selected input is r
 | Required field | Pre-run human-authored record |
 | --- | --- |
 | Input and units | Tesla market reference price, USD/share. |
-| Old and new values | _Record exact values and units._ |
-| AI-off prediction | **STUDENT: write this before the run, without AI help.** State expected direction of corporate guard, TSLA cap, portfolio/action result, and system-use result. |
-| Prediction date/time | _Add before running._ |
+| Old and new values | $354.81/share to $15.00/share. |
+| AI-off prediction | 1. I think that lowering the share price will not pass the guard gate and the cap will be zero. 2. Assuming it does not meet constraints, the action recommendation will be to not authorize a TSLA allocation. 3. The system seems to be accurate and we should approve. |
+| Prediction date/time | 12/2/2026 7:09PM |
 | Immutable pre-run commit and GitHub link | _Commit this prediction before running the changed input._ |
 
 ### Post-run record — complete only after the pre-run commit

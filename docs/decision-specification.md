@@ -64,7 +64,7 @@ Use the frozen Project 1 Tesla valuation result and the frozen/revalidated Merid
 
 ### Locked Changed-Input Record
 
-Before the run, the student writes and commits an AI-off prediction for one input that travels through both components. Candidate: lower Tesla terminal growth or FY2027 margin, which should reduce valuation support, change/zero the TSLA cap, and change the allocation/action recommendation. The record will contain the commit ID, old/new values and units, expected direction, actual result, decision effect, and failure diagnosis if needed.
+Before the run, the student writes and commits an AI-off prediction for one input that travels through both components. The selected input is Tesla market reference price, changed from $354.81/share to $15.00/share. The record contains the commit ID, old/new values and units, expected direction, actual result, decision effect, and failure diagnosis for the divergence.
 
 ### Cross-component contradiction test
 

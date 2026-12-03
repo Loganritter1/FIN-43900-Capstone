@@ -28,4 +28,4 @@ python run_validation.py
 
 The generated [visible output](output/visible-output.md) states the current action and system-use recommendations without requiring a reviewer to run the app.
 
-Architecture and evidence plan are in progress. The visible output, validation record, memo, launch-post draft, and video materials will be added before submission.
+The frozen base-case committee decision is **do not authorize TSLA; defer live decision use of the system**. The visible output separately labels validation scenarios, including the completed locked changed-input test; a scenario result does not replace the frozen-base decision.

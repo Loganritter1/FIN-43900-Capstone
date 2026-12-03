@@ -68,6 +68,6 @@ with right:
     else:
         st.error(result.portfolio.reason)
 
-st.subheader("Committee recommendations")
+st.subheader("Committee recommendations for displayed inputs")
 st.write(f"**Action:** {result.action_recommendation}")
 st.write(f"**System use:** {result.system_recommendation}")

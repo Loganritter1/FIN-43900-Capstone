@@ -6,7 +6,7 @@
 
 **Ask:** Decide whether to authorize a TSLA satellite allocation in the Meridian Foundation Reserve and whether to approve the integrated decision system for committee use.
 
-**Recommendation:** Do **not** authorize a TSLA allocation at the frozen valuation date; retain TSLA on the watch list. **Defer** approval of the integrated system beyond a non-funded demonstration until a dated TSLA market-data series, implementation-cost treatment, and the completed locked changed-input record are in place.
+**Recommendation:** Do **not** authorize a TSLA allocation at the frozen valuation date; retain TSLA on the watch list. **Defer** approval of the integrated system for live committee decision use. A non-funded pilot may be considered only after a dated TSLA market-data series, implementation-cost treatment, and a cold-run check are in place.
 
 The intended user is the Meridian Foundation Reserve Committee. The decision horizon is seven years with annual rebalancing. The system is an educational decision-support tool; it neither forecasts market returns nor authorizes a trade.
 
@@ -20,7 +20,9 @@ Using Project 2's frozen Yahoo adjusted-close ETF data downloaded October 22, 20
 
 ## Validation and challenge evidence
 
-The system rejects invalid or asymmetric correlations, invalid price cells, and malformed AI output. Nine automated tests currently pass, including known behavior for the corporate-to-portfolio handoff, a confirmed high-severity AI review hold, an infeasible reserve constraint, and a mocked Purdue API response.
+The system rejects invalid or asymmetric correlations, invalid price cells, and malformed AI output. Twelve automated tests pass, including known behavior for the corporate-to-portfolio handoff, the locked market-price change, a confirmed high-severity AI review hold, an infeasible reserve constraint, and a mocked Purdue API response.
+
+The completed Locked Changed-Input Record lowered only the market reference price from $354.81 to $15.00 per share. With intrinsic value held at $21.21, DCF upside changed from -94.0% to 41.4%, so the corporate guard passed and handed the portfolio engine a 5% TSLA cap. The lowest-volatility portfolio still selected 0% TSLA. That difference is a deliberate decision-use finding: a corporate eligibility cap is a limit, not an instruction to fund a position. It reinforces the frozen-base no-allocation/defer recommendation rather than replacing it.
 
 The cross-component challenge deliberately creates a corporate-pass case ($500 intrinsic value and $300 downside value) but imposes a 95% reserve minimum. The portfolio engine returns no feasible allocation. The system does not force a TSLA position; it changes the action recommendation to no authorization and the system recommendation to revise. This is the intended behavior when corporate enthusiasm conflicts with portfolio rules.
 
@@ -38,4 +40,4 @@ Stop or reverse the recommendation if any of the following occurs:
 - transaction costs, taxes, liquidity, or turnover make the portfolio infeasible; or
 - a documented input challenge materially changes the allocation or system-use verdict.
 
-For committee approval beyond a non-funded pilot, require a documented TSLA price series and correlations, a complete Locked Changed-Input Record, corrected AI-output challenge evidence, a fresh cold run, and approved implementation-cost assumptions.
+For a non-funded pilot, require a documented TSLA price series and correlations, corrected AI-output challenge evidence, a fresh cold run, and approved implementation-cost assumptions. Do not move from pilot to live decision use until the committee explicitly decides whether an eligible 5% sleeve must be funded or may remain at 0%, and the resulting portfolio passes every active constraint.

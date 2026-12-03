@@ -27,7 +27,7 @@ python -m streamlit run app.py
 | Correlation safety | Asymmetric correlation input raises `ValueError` | Prevents silent use of invalid covariance inputs |
 | AI output safety | Malformed JSON, unsupported labels, missing/mismatched citation, and unconfirmed high risk cannot alter the action | The model is an accountable indicator, not a decision maker |
 | Purdue API behavior | Unit test mocks the documented non-streaming chat response; missing `GENAI_API_KEY` fails safely | No key is committed; manual fallback remains available |
-| Cold-run evidence | Initial local clean-folder run is pending final dependency install and final documentation freeze | Must be completed before submission |
+| Cold-run evidence | 2026-12-02: installed `requirements.txt` into a fresh isolated package folder; imported Streamlit 1.68.0 and Requests 2.34.2; all 12 tests passed; `run_validation.py` regenerated visible output; and `python -m streamlit run app.py` served successfully. First setup limitation: this machine's Python 3.13 could not create a `venv` because `ensurepip` is missing, so an isolated package-folder fallback was used. A testing-only forced-port launch conflicted with Streamlit development mode; the README-equivalent launch without a forced port served successfully. | A clean user can reproduce the named output from declared dependencies; the two local environment limitations are disclosed rather than hidden. |
 
 ## AI component, prompt, and challenge protocol
 

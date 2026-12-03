@@ -43,6 +43,8 @@ def section(title, result):
 
 def main():
     base = evaluate_system()
+    # Locked Changed-Input Record: market reference price only; not a forecast.
+    locked_market_price_stress = evaluate_system(market_price=15.00)
     # Demonstrates the corporate-to-investment handoff, not a forecast.
     passing_corporate = evaluate_system(intrinsic_value=500, downside_value=300)
     contradiction = evaluate_system(intrinsic_value=500, downside_value=300, minimum_reserve=0.95)
@@ -62,6 +64,7 @@ def main():
 **Portfolio price-data boundary:** {PORTFOLIO_AS_OF}
 
 {section('Frozen base case', base)}
+{section('Locked market-reference-price stress ($354.81 to $15.00)', locked_market_price_stress)}
 {section('Corporate-pass scenario', passing_corporate)}
 ## Cross-component contradiction test
 

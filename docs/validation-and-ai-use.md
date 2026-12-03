@@ -57,18 +57,18 @@ The following cannot be generated after the fact. Before the selected input is r
 | Old and new values | $354.81/share to $15.00/share. |
 | AI-off prediction | 1. I think that lowering the share price will not pass the guard gate and the cap will be zero. 2. Assuming it does not meet constraints, the action recommendation will be to not authorize a TSLA allocation. 3. The system seems to be accurate and we should approve. |
 | Prediction date/time | 12/2/2026 7:09PM |
-| Immutable pre-run commit and GitHub link | _Commit this prediction before running the changed input._ |
+| Immutable pre-run commit and GitHub link | [`546808c` — Lock completed changed-input prediction](https://github.com/Loganritter1/FIN-43900-Capstone/commit/546808ca3b30ab2a47a0c5b78dc80a00657ee6e1), committed before the changed-input run. |
 
 ### Post-run record — complete only after the pre-run commit
 
 | Required field | Result |
 | --- | --- |
-| Run date/time | _Add after the run._ |
-| Before result | _Copy from generated visible output._ |
-| After result | _Copy from generated visible output._ |
-| Expected versus actual direction | _Explain match or divergence._ |
-| Decision effect | _State action and system-use effect._ |
-| Failure diagnosis if prediction diverged | _Required when applicable._ |
+| Run date/time | 2026-12-02 19:38 EST (confirmed app display). |
+| Before result | At $354.81/share: DCF upside -94.0%; corporate guard failed; TSLA cap 0%; allocation SGOV 60% / ACWI 40% / TSLA 0%; action was no TSLA allocation; system use was defer approval. |
+| After result | At $15.00/share: DCF upside 41.4%; corporate and downside guards passed; TSLA cap 5%; allocation still showed SGOV 60% / ACWI 40% / TSLA 0%; action was authorize at most a 5% TSLA satellite sleeve; system use was approve a non-funded pilot, subject to validating live implementation costs. |
+| Expected versus actual direction | The expected corporate-fail and zero-cap directions diverged: lowering the market reference price increased DCF upside because intrinsic value was held fixed while the denominator fell. The expected no-allocation action also diverged, although the displayed portfolio itself remained 0% TSLA. The prediction that system use should approve broadly matched only at the constrained pilot level, not as live implementation approval. |
+| Decision effect | The action changed from no TSLA allocation to conditional authorization of a 5% cap. System use changed from defer to approve a non-funded pilot. The 5% corporate cap with a displayed 0% TSLA portfolio is a cross-component contradiction for committee review: eligibility does not itself create an implemented TSLA allocation. |
+| Failure diagnosis if prediction diverged | This was not a code error. The prediction misunderstood the valuation direction: holding intrinsic value constant while lowering the market reference price increases `(intrinsic value / market price) - 1`. The portfolio engine's lowest-volatility feasible allocation also chose 0% TSLA despite the now-permitted 5% cap; this requires an explicit committee decision on whether a permitted sleeve should be funded or remain at zero. |
 
 ## Limitations and process stop
 

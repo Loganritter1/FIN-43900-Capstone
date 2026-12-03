@@ -17,6 +17,18 @@
 - Action recommendation: Do not authorize a TSLA allocation; retain TSLA on the watch list.
 - System-use recommendation: Defer system approval pending a corporate case that passes the documented guards.
 
+## Locked market-reference-price stress ($354.81 to $15.00)
+
+- Corporate intrinsic value / downside value / market reference: $21.21 / $18.38 / $15.00
+- Corporate valuation upside: 41.40%
+- Corporate guard: PASS — Valuation and downside guards pass.
+- TSLA maximum weight handed to portfolio engine: 5%
+- Portfolio allocation: SGOV 60%, VGIT 0%, VCIT 0%, ACWI 40%, TSLA 0%
+- Expected return / volatility / reserve-eligible weight: 6.61% / 5.99% / 60.00%
+- Portfolio guard: PASS — Lowest-volatility feasible grid allocation.
+- Action recommendation: Authorize at most a 5% TSLA satellite sleeve, subject to all displayed constraints.
+- System-use recommendation: Approve a non-funded pilot; validate live implementation costs before any adoption.
+
 ## Corporate-pass scenario
 
 - Corporate intrinsic value / downside value / market reference: $500.00 / $300.00 / $354.81

@@ -219,11 +219,16 @@ def select_portfolio(
 def evaluate_system(
     intrinsic_value: float = FROZEN_DCF_PER_SHARE,
     downside_value: float = FROZEN_DOWNSIDE_PER_SHARE,
+    market_price: float = MARKET_PRICE,
     ai_review_hold: bool = False,
     **portfolio_kwargs,
 ) -> SystemAssessment:
     """Run the full corporate-to-portfolio handoff and issue both recommendations."""
-    corporate = assess_corporate(intrinsic_value=intrinsic_value, downside_value=downside_value)
+    corporate = assess_corporate(
+        intrinsic_value=intrinsic_value,
+        downside_value=downside_value,
+        market_price=market_price,
+    )
     tsla_cap = TSLA_SATELLITE_CAP if corporate.eligible and not ai_review_hold else 0.0
     portfolio = select_portfolio(tsla_cap=tsla_cap, **portfolio_kwargs)
     if not corporate.eligible:

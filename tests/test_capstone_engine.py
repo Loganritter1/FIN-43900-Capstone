@@ -16,6 +16,11 @@ class CapstoneEngineTests(unittest.TestCase):
         self.assertEqual(result.tsla_cap, 0.05)
         self.assertLessEqual(result.portfolio.weights["TSLA"], 0.05)
 
+    def test_lower_market_reference_price_changes_corporate_handoff(self):
+        result = evaluate_system(market_price=15)
+        self.assertTrue(result.corporate.eligible)
+        self.assertEqual(result.tsla_cap, 0.05)
+
     def test_confirmed_high_ai_flag_removes_tsla_eligibility(self):
         result = evaluate_system(intrinsic_value=500, downside_value=300, ai_review_hold=True)
         self.assertEqual(result.tsla_cap, 0.0)

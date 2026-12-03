@@ -17,7 +17,8 @@ with st.sidebar:
     st.header("Corporate inputs")
     intrinsic = st.number_input("Tesla intrinsic value per share ($)", min_value=1.0, value=float(FROZEN_DCF_PER_SHARE))
     downside = st.number_input("Tesla downside value per share ($)", min_value=1.0, value=float(FROZEN_DOWNSIDE_PER_SHARE))
-    st.caption(f"Frozen Project 1 market price: ${MARKET_PRICE:,.2f} on 2026-09-30")
+    market_price = st.number_input("Tesla market reference price per share ($)", min_value=1.0, value=float(MARKET_PRICE))
+    st.caption("Frozen Project 1 market-price input: $354.81 on 2026-09-30")
 
 st.subheader("Optional guarded AI risk review")
 source_citation = st.text_input("Source citation", placeholder="Tesla 2026 10-K, page X")
@@ -47,7 +48,12 @@ if raw_output:
     except ValueError as error:
         st.error(f"Rejected AI output: {error}")
 
-result = evaluate_system(intrinsic_value=intrinsic, downside_value=downside, ai_review_hold=review_hold)
+result = evaluate_system(
+    intrinsic_value=intrinsic,
+    downside_value=downside,
+    market_price=market_price,
+    ai_review_hold=review_hold,
+)
 left, right = st.columns(2)
 with left:
     st.subheader("Corporate guard")

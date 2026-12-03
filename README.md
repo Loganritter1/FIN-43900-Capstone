@@ -8,7 +8,7 @@ This system supports the Meridian Foundation Reserve Committee in deciding wheth
 
 The system connects a dated Tesla corporate-finance valuation and downside assessment to the Meridian allocation engine. A failed corporate guard sets TSLA's permitted portfolio weight to zero; a passing corporate result permits a capped allocation only if the portfolio also satisfies its return, volatility, reserve, and concentration rules.
 
-The initial specification is in [`docs/decision-specification.md`](docs/decision-specification.md). This folder is intentionally separate from the submitted Project 1 and Project 2 work while their reusable components are inventoried and repaired.
+The initial specification is in [`docs/decision-specification.md`](docs/decision-specification.md). Input lineage and primary-source locators are in [`docs/source-ledger.md`](docs/source-ledger.md), while transformations and limits are in [`docs/data-card.md`](docs/data-card.md).
 
 ## Current status
 

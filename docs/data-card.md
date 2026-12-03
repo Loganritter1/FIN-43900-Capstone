@@ -12,3 +12,5 @@
 | TSLA scenario sleeve | Interim scenario inputs in `capstone_engine.py` | Used only when an analyst supplies a passing corporate scenario; never needed by the frozen base result because TSLA is capped at 0% | Must be replaced by a dated, documented TSLA price series before any system approval beyond a non-funded pilot |
 
 The frozen price CSV is checked for blank, non-numeric, non-positive, and insufficient observations. The application rejects invalid price data and asymmetric or out-of-range correlations rather than imputing or silently continuing.
+
+The primary-source locators and the Project 1-to-Capstone lineage are consolidated in [source-ledger.md](source-ledger.md).

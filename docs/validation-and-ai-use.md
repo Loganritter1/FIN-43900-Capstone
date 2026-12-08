@@ -47,7 +47,7 @@ The named in-system AI component is `ai_risk.py:call_purdue_genai`. It calls Pur
 | Final validated output | `{"label":"capital_expenditure","severity":"medium","evidence":"We currently expect our capital expenditures to exceed $20 billion in 2026 driven by our AI initiatives.","source_citation":"Tesla, Inc., Form 10-K for year ended December 31, 2025, MD&A—Cash Flow and Capital Expenditure Trends, SEC EDGAR"}` |
 | Validation and decision effect | The app validated the final output as `capital_expenditure / medium`; review hold was `False`. No AI output changed a DCF assumption, allocation, or recommendation. This supports the intended guardrail: the AI produces a reviewable indicator, not a decision. |
 
-## Locked Changed-Input Record — must be completed honestly
+## Locked Changed-Input Record 
 
 The following cannot be generated after the fact. Before the selected input is run, the student must write the prediction without AI assistance, commit it to GitHub, and retain the commit link. The selected end-to-end input is Tesla market reference price: it changes the corporate eligibility result, TSLA cap, and action recommendation.
 
@@ -59,7 +59,7 @@ The following cannot be generated after the fact. Before the selected input is r
 | Prediction date/time | 12/2/2026 7:09PM |
 | Immutable pre-run commit and GitHub link | [`546808c` — Lock completed changed-input prediction](https://github.com/Loganritter1/FIN-43900-Capstone/commit/546808ca3b30ab2a47a0c5b78dc80a00657ee6e1), committed before the changed-input run. |
 
-### Post-run record — complete only after the pre-run commit
+### Post-run record 
 
 | Required field | Result |
 | --- | --- |

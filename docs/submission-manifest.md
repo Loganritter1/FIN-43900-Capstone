@@ -14,9 +14,9 @@ Access: confirm the instructional team can open this repository while logged out
 | 5 | Visible executed output | <https://github.com/Loganritter1/FIN-43900-Capstone/blob/main/output/visible-output.md> | Shows dated inputs, results, and recommendations without running the app. |
 | 6 | AI component pointer | <https://github.com/Loganritter1/FIN-43900-Capstone/blob/main/ai_risk.py#L63> | `call_purdue_genai`; validation guard is `validate_model_output`. |
 | 7 | Launch-post draft | <https://github.com/Loganritter1/FIN-43900-Capstone/blob/main/docs/launch-post.md> | Publishing is optional; attach/link this draft. |
-| 8 | Video 1 — AI build process | <https://www.youtube.com/watch?v=OIpFqf8CSB4> | 2:45; under 6:00 maximum. Confirm Unlisted/Public status and corrected captions. |
+| 8 | Video 1 — AI build process | <https://www.youtube.com/watch?v=OIpFqf8CSB4> | 2:46; under 6:00 maximum. Confirm Unlisted/Public status and corrected captions. |
 | 9 | Video 2 — technical overview | <https://www.youtube.com/watch?v=30qCBwTxCig> | 4:07; under 10:00 maximum. Confirm Unlisted/Public status and corrected captions. |
-| 10 | Video 3 — committee presentation | <https://www.youtube.com/watch?v=tsAmPsPQDTc> | 2:45; under 8:00 maximum; opens with the live system. Confirm Unlisted/Public status and corrected captions. |
+| 10 | Video 3 — committee presentation | <https://www.youtube.com/watch?v=tsAmPsPQDTc> | 2:47; under 8:00 maximum; opens with the live system. Confirm Unlisted/Public status and corrected captions. |
 | 11 | Transcript: Video 1 | <https://github.com/Loganritter1/FIN-43900-Capstone/blob/main/docs/transcript-video-1.txt> | Create after YouTube captions are corrected. |
 | 12 | Transcript: Video 2 | <https://github.com/Loganritter1/FIN-43900-Capstone/blob/main/docs/transcript-video-2.txt> | Create after YouTube captions are corrected. |
 | 13 | Transcript: Video 3 | <https://github.com/Loganritter1/FIN-43900-Capstone/blob/main/docs/transcript-video-3.txt> | Create after YouTube captions are corrected. |

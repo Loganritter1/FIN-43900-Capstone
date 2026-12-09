@@ -1,0 +1,15 @@
+I used OpenAI Codex, GPT-5, for development support, and this system contains a guarded generative-AI risk-extraction component. I reviewed the evidence and made the analysis and decision myself. This is for education only and is not investment advice.
+
+This capstone is the Tesla-Informed Meridian Decision System. It answers two committee questions: first, whether Tesla can be included as a small satellite position in the Meridian Foundation Reserve; and second, whether the committee should approve, revise, defer, or reject the system for decision use.
+
+I did not build a third unrelated project. I reused and repaired two earlier projects. Project 1 supplied the dated Tesla FCFF valuation and downside analysis. Project 2 supplied the constrained Meridian reserve-portfolio engine. The important integration is that the corporate result becomes a portfolio input: if Tesla fails the corporate guard, the portfolio engine receives a zero percent TSLA cap. If it passes, TSLA can only be considered up to five percent.
+
+The required generative-AI component is intentionally narrow. It reads a source-cited filing or management excerpt and returns one structured risk label in JSON. My deterministic code cannot decide whether text from a filing is about demand, margin, capital expenditure, liquidity, regulation, or competition. The AI can assist with that extraction, but the response is guarded.
+
+The app rejects output that is not valid JSON, uses an unsupported label, lacks evidence, or has a citation that does not match the source. A high-severity flag only creates a review hold after an analyst confirms it. The AI cannot change the DCF, select an allocation, or authorize a trade.
+
+I also documented a case where I challenged the AI. Using Tesla's 2025 Form 10-K discussion of expected 2026 capital expenditures above twenty billion dollars, the initial output labeled the risk high severity. I reviewed the excerpt and concluded that it supports elevated planned capital expenditures, but it does not establish financial distress or a funding shortfall. I corrected the severity to medium. The final medium result passed the validation guard and did not create a hold.
+
+AI helped with development support and the bounded text extraction. I selected the decision rules, the source evidence, the valuation inputs, and the recommendation. The source ledger, tests, and locked changed-input record make those choices reviewable.
+
+The main design choice is that AI is a constrained indicator, not an authority. The financial analysis and final committee decision remain mine.

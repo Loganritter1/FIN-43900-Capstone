@@ -1,0 +1,15 @@
+I used OpenAI Codex, GPT-5, for development support, and this system contains a guarded generative-AI risk-extraction component. I reviewed the evidence and made the analysis and decision myself. This is for education only and is not investment advice.
+
+This committee presentation asks for two decisions: whether to authorize a TSLA satellite allocation in the Meridian Foundation Reserve, and whether to approve, revise, defer, or reject this integrated system for committee use.
+
+The frozen Project 1 valuation is dated September 30, 2026. Tesla's intrinsic value is twenty-one dollars and twenty-one cents per share, compared with a market reference price of three-hundred-fifty-four dollars and eighty-one cents. That produces negative ninety-four percent valuation upside. The downside value of eighteen dollars and thirty-eight cents also fails the corporate guard.
+
+Because the corporate guard fails, the system sends a zero percent TSLA cap to the investment engine. The resulting feasible core reserve allocation is sixty percent SGOV and forty percent ACWI. It has a historical estimated annual return of six-point-six-one percent, volatility of five-point-nine-nine percent, and sixty percent reserve-eligible weight. A feasible core portfolio does not override failed corporate evidence.
+
+My action recommendation is: do not authorize a TSLA allocation at the frozen valuation date; retain TSLA on the watch list. My system-use recommendation is: defer live committee decision use. These are separate recommendations because a system can calculate correctly and still lack the evidence required for live deployment.
+
+The locked changed-input test proves the integration travels end to end. When I lowered only the market reference price to fifteen dollars, the valuation guard passed and the corporate component allowed a five percent TSLA cap. But the lowest-volatility portfolio still selected zero percent TSLA. The conclusion is important: eligibility is a ceiling, not a trade order. The committee must not treat a five percent cap as a required allocation.
+
+I would reverse or stop this recommendation if the corporate downside guard fails, the portfolio becomes infeasible, source inputs become stale, a validated high-severity AI flag requires review, or implementation costs, taxes, liquidity, or turnover make the portfolio infeasible. I would only consider a non-funded pilot after adding a dated TSLA price series and correlations, implementation-cost assumptions, current source evidence, and a fresh cold run.
+
+My committee ask is to keep TSLA on the watch list and defer live system use today. The system is suitable for a non-funded pilot only after the stated evidence gaps are closed. Thank you.

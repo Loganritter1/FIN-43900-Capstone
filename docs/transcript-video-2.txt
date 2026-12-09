@@ -1,0 +1,21 @@
+I used OpenAI Codex, GPT-5, for development support, and this system contains a guarded generative-AI risk-extraction component. I reviewed the evidence and made the analysis and decision myself. This is for education only and is not investment advice.
+
+This is the running Tesla-Informed Meridian Decision System. I will show the full technical flow from corporate valuation to the portfolio recommendation.
+
+The three corporate inputs are Tesla intrinsic value per share, downside value per share, and market reference price. The frozen Project 1 base values are twenty-one dollars and twenty-one cents intrinsic value, eighteen dollars and thirty-eight cents downside value, and a three-hundred-fifty-four-dollar-and-eighty-one-cent market reference price dated September 30, 2026.
+
+The corporate guard calculates valuation upside and checks the downside condition. In the frozen base case, upside is negative ninety-four percent, so the corporate guard fails. That result is not just displayed: it passes a zero percent TSLA maximum weight to the portfolio engine.
+
+The investment component reuses the Meridian long-only reserve allocation engine. It uses the frozen SGOV, VGIT, VCIT, and ACWI data, along with return, volatility, reserve, and concentration constraints. The base allocation is sixty percent SGOV and forty percent ACWI, with zero TSLA. The action is not to authorize TSLA and retain it on the watch list. The system-use recommendation is to defer live decision use.
+
+This section is the bounded AI workflow. I can enter a source citation, excerpt, and either the Purdue GenAI response or the documented manual fallback. The app validates the response before using it. The completed example is capital expenditure risk at medium severity. Because it is medium, the review hold is false. A high-severity result would still require explicit analyst confirmation before imposing a hold.
+
+The central technical handoff is corporate eligibility to portfolio cap. Failed corporate eligibility, or a confirmed high-severity AI review hold, sets the cap to zero. Passed corporate eligibility permits no more than a five percent cap. The portfolio engine then independently checks whether a feasible allocation exists. That prevents a positive corporate view from overriding the mandate.
+
+This visible executed output lets a reviewer see the material inputs, as-of dates, results, and recommendation without starting the app. It includes the frozen base case, the locked changed-input test, a corporate-pass scenario, and the cross-component contradiction test.
+
+For the locked changed-input record, I wrote and committed my AI-off prediction before changing the market reference price from three-hundred-fifty-four dollars and eighty-one cents to fifteen dollars. The result differed from my expectation: holding intrinsic value fixed while lowering the denominator increased the DCF upside to forty-one-point-four percent. The corporate guard passed and the cap became five percent. But the lowest-volatility portfolio still selected zero percent TSLA. That shows eligibility is a limit, not an instruction to fund a position.
+
+The cross-component failure test forces a corporate-pass case while raising the reserve minimum to ninety-five percent. No feasible portfolio exists, and the system recommends no authorization and revision rather than forcing an ineligible result. The test suite has twelve passing tests covering the handoff, malformed AI output, high-risk confirmation, correlation safety, the changed-input case, and infeasibility.
+
+The system is technically reproducible, but it is deliberately not approved for live use until the remaining implementation assumptions and dated TSLA market series are documented.

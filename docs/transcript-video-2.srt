@@ -1,0 +1,395 @@
+1
+00:00:01,199 --> 00:00:05,759
+I used OpenAI Codex, GPT-5, for
+
+2
+00:00:04,080 --> 00:00:08,080
+development support and this system
+
+3
+00:00:05,759 --> 00:00:10,400
+contains a guarded generative AI risk
+
+4
+00:00:08,080 --> 00:00:12,160
+extraction component. I reviewed the
+
+5
+00:00:10,400 --> 00:00:14,559
+evidence and made the analysis and
+
+6
+00:00:12,160 --> 00:00:17,520
+decision myself. This is for education
+
+7
+00:00:14,559 --> 00:00:19,600
+only and is not investment advice. This
+
+8
+00:00:17,520 --> 00:00:21,680
+is the running Tesla informed meridian
+
+9
+00:00:19,600 --> 00:00:23,920
+decision system. I will show the full
+
+10
+00:00:21,680 --> 00:00:26,560
+technical flow from corporate valuation
+
+11
+00:00:23,920 --> 00:00:28,400
+to the portfolio recommendation. The
+
+12
+00:00:26,560 --> 00:00:30,640
+three corporate inputs are Tesla
+
+13
+00:00:28,400 --> 00:00:32,960
+intrinsic value per share, downside
+
+14
+00:00:30,640 --> 00:00:36,079
+value per share, and market reference
+
+15
+00:00:32,960 --> 00:00:38,640
+price. The frozen project one base
+
+16
+00:00:36,079 --> 00:00:41,760
+values are $21.21
+
+17
+00:00:38,640 --> 00:00:45,760
+intrinsic value, $18.38
+
+18
+00:00:41,760 --> 00:00:47,760
+downside value, and a $354.81
+
+19
+00:00:45,760 --> 00:00:50,559
+market reference price dated from
+
+20
+00:00:47,760 --> 00:00:52,719
+September 30th, 2026.
+
+21
+00:00:50,559 --> 00:00:54,239
+The corporate guard calculates valuation
+
+22
+00:00:52,719 --> 00:00:56,480
+upside and checks the downside
+
+23
+00:00:54,239 --> 00:00:59,520
+condition. In the frozen base case,
+
+24
+00:00:56,480 --> 00:01:01,840
+upside is negative 94%. So the corporate
+
+25
+00:00:59,520 --> 00:01:04,799
+guard fails. That result is not just
+
+26
+00:01:01,840 --> 00:01:07,600
+displayed. It passes a 0% Tesla maximum
+
+27
+00:01:04,799 --> 00:01:09,600
+weight to the portfolio engine.
+
+28
+00:01:07,600 --> 00:01:12,600
+The investment component reuses the
+
+29
+00:01:09,600 --> 00:01:12,600
+Meridian.
+
+30
+00:01:14,320 --> 00:01:18,560
+The investment component reuses the
+
+31
+00:01:16,240 --> 00:01:22,720
+Meridian long only reserve allocation
+
+32
+00:01:18,560 --> 00:01:26,560
+engine. It uses the frozen SGOV, VGIT,
+
+33
+00:01:22,720 --> 00:01:29,200
+VCIT and ACWI data along with return,
+
+34
+00:01:26,560 --> 00:01:32,560
+volatility, reserve and concentration
+
+35
+00:01:29,200 --> 00:01:37,439
+constraints. The base allocation is 60%
+
+36
+00:01:32,560 --> 00:01:39,600
+SGOV and 40% ACWI with zero Tesla. The
+
+37
+00:01:37,439 --> 00:01:41,840
+action is to not authorize Tesla and
+
+38
+00:01:39,600 --> 00:01:43,920
+retain it on the watch list. The system
+
+39
+00:01:41,840 --> 00:01:46,240
+use recommendation is to defer live
+
+40
+00:01:43,920 --> 00:01:48,640
+decision use. This section is the
+
+41
+00:01:46,240 --> 00:01:50,799
+bounded AI workflow. I can enter a
+
+42
+00:01:48,640 --> 00:01:53,200
+source citation, excerpts, and either
+
+43
+00:01:50,799 --> 00:01:55,759
+the Purdue Gen AI response or the
+
+44
+00:01:53,200 --> 00:01:58,479
+documented manual fallback. The app
+
+45
+00:01:55,759 --> 00:02:00,479
+validates the response before using it.
+
+46
+00:01:58,479 --> 00:02:02,960
+The completed example is capital
+
+47
+00:02:00,479 --> 00:02:05,119
+expenditure risk at medium severity.
+
+48
+00:02:02,960 --> 00:02:07,680
+Because it is medium, the review hold is
+
+49
+00:02:05,119 --> 00:02:09,840
+false. A high severity result will still
+
+50
+00:02:07,680 --> 00:02:12,560
+require explicit analyst confirmation
+
+51
+00:02:09,840 --> 00:02:14,959
+before imposing a hold. This is the
+
+52
+00:02:12,560 --> 00:02:16,480
+Python engine for the app. The central
+
+53
+00:02:14,959 --> 00:02:19,120
+technical handoff is corporate
+
+54
+00:02:16,480 --> 00:02:21,120
+eligibility to portfolio cap. Failed
+
+55
+00:02:19,120 --> 00:02:23,440
+corporate eligibility or a confirmed
+
+56
+00:02:21,120 --> 00:02:26,239
+high severity AI review hold sets the
+
+57
+00:02:23,440 --> 00:02:29,200
+cap to zero. Passed corporate eligibility
+
+58
+00:02:26,239 --> 00:02:31,200
+permits no more than 5% cap. The
+
+59
+00:02:29,200 --> 00:02:33,040
+portfolio engine then independently
+
+60
+00:02:31,200 --> 00:02:34,720
+checks whether a feasible allocation
+
+61
+00:02:33,040 --> 00:02:36,720
+exists
+
+62
+00:02:34,720 --> 00:02:39,519
+that prevents a positive corporate view
+
+63
+00:02:36,720 --> 00:02:41,680
+from overriding the mandate.
+
+64
+00:02:39,519 --> 00:02:44,000
+This visible executed output lets a
+
+65
+00:02:41,680 --> 00:02:46,480
+reviewer see the material inputs, as-of
+
+66
+00:02:44,000 --> 00:02:48,720
+dates, results, and recommendation
+
+67
+00:02:46,480 --> 00:02:50,959
+without starting the app. It includes
+
+68
+00:02:48,720 --> 00:02:53,519
+the frozen base case, the locked changed-input
+
+69
+00:02:50,959 --> 00:02:55,360
+input test, a corporate pass scenario,
+
+70
+00:02:53,519 --> 00:02:58,400
+and the cross component contradiction
+
+71
+00:02:55,360 --> 00:03:00,879
+test. For the locked changed-input
+
+72
+00:02:58,400 --> 00:03:02,560
+record, I wrote and committed my AI off
+
+73
+00:03:00,879 --> 00:03:06,080
+prediction before changing the market
+
+74
+00:03:02,560 --> 00:03:09,120
+reference price from $354.81
+
+75
+00:03:06,080 --> 00:03:11,440
+to $15. The result differed from my
+
+76
+00:03:09,120 --> 00:03:13,280
+expectation. Holding intrinsic value
+
+77
+00:03:11,440 --> 00:03:17,360
+fixed while lowering the denominator
+
+78
+00:03:13,280 --> 00:03:19,200
+increased the DCF upside to 41.4%.
+
+79
+00:03:17,360 --> 00:03:22,159
+The corporate guard passed and the cap
+
+80
+00:03:19,200 --> 00:03:25,599
+became 5%. But the lowest volatility
+
+81
+00:03:22,159 --> 00:03:28,000
+portfolio still selected 0% Tesla. That
+
+82
+00:03:25,599 --> 00:03:30,799
+shows eligibility is a limit, not an
+
+83
+00:03:28,000 --> 00:03:33,120
+instruction to fund a position.
+
+84
+00:03:30,799 --> 00:03:35,120
+The cross component failure test forces
+
+85
+00:03:33,120 --> 00:03:37,599
+a corporate pass case while raising the
+
+86
+00:03:35,120 --> 00:03:40,159
+reserve minimum to 95%.
+
+87
+00:03:37,599 --> 00:03:42,400
+No feasible portfolio exists and the
+
+88
+00:03:40,159 --> 00:03:44,080
+system recommends no authorization and
+
+89
+00:03:42,400 --> 00:03:47,040
+revision rather than forcing an
+
+90
+00:03:44,080 --> 00:03:49,360
+ineligible result. The test suite has 12
+
+91
+00:03:47,040 --> 00:03:51,760
+passing tests covering the handoff
+
+92
+00:03:49,360 --> 00:03:54,319
+malformed AI output, high-risk
+
+93
+00:03:51,760 --> 00:03:57,040
+confirmation correlation safety the
+
+94
+00:03:54,319 --> 00:03:59,040
+changed-input case, and infeasibility. The
+
+95
+00:03:57,040 --> 00:04:01,120
+system is technically reproducible, but
+
+96
+00:03:59,040 --> 00:04:03,120
+it is deliberately not approved for live
+
+97
+00:04:01,120 --> 00:04:05,120
+use until the remaining implementation
+
+98
+00:04:03,120 --> 00:04:08,400
+assumptions and dated Tesla market
+
+99
+00:04:05,120 --> 00:04:08,400
+series are documented.

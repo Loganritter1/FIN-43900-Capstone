@@ -1,0 +1,275 @@
+1
+00:00:00,800 --> 00:00:06,000
+I used OpenAI Codex, GPT-5, for
+
+2
+00:00:04,080 --> 00:00:08,160
+development support and this system
+
+3
+00:00:06,000 --> 00:00:10,400
+contains a guarded generative AI risk
+
+4
+00:00:08,160 --> 00:00:12,080
+extraction component. I reviewed the
+
+5
+00:00:10,400 --> 00:00:14,000
+evidence and made the analysis and
+
+6
+00:00:12,080 --> 00:00:16,720
+decision myself. This is for education
+
+7
+00:00:14,000 --> 00:00:18,480
+only and is not investment advice. This
+
+8
+00:00:16,720 --> 00:00:20,720
+committee presentation asks for two
+
+9
+00:00:18,480 --> 00:00:22,800
+decisions. Whether to authorize a Tesla
+
+10
+00:00:20,720 --> 00:00:24,960
+satellite allocation in the Meridian
+
+11
+00:00:22,800 --> 00:00:27,439
+Foundation Reserve and whether to
+
+12
+00:00:24,960 --> 00:00:30,080
+approve, revise, defer, or reject this
+
+13
+00:00:27,439 --> 00:00:32,399
+integrated system for committee use. The
+
+14
+00:00:30,080 --> 00:00:35,600
+frozen project one valuation is dated
+
+15
+00:00:32,399 --> 00:00:38,000
+September 30th, 2026. Tesla's intrinsic
+
+16
+00:00:35,600 --> 00:00:40,000
+value is $21.21
+
+17
+00:00:38,000 --> 00:00:44,040
+per share compared with the market
+
+18
+00:00:40,000 --> 00:00:44,040
+reference price of $354.81.
+
+19
+00:00:44,320 --> 00:00:51,039
+That produces negative 94% valuation
+
+20
+00:00:47,039 --> 00:00:53,440
+upside. The downside value of $18.38
+
+21
+00:00:51,039 --> 00:00:55,280
+also fails the corporate guard. Because
+
+22
+00:00:53,440 --> 00:00:57,760
+the corporate guard fails, the system
+
+23
+00:00:55,280 --> 00:01:00,000
+sends a 0% Tesla cap to the investment
+
+24
+00:00:57,760 --> 00:01:03,520
+engine. The resulting feasible core
+
+25
+00:01:00,000 --> 00:01:06,479
+reserve allocation is 60% SGOV, 40%
+
+26
+00:01:03,520 --> 00:01:09,200
+ACWI. It has a historical estimated
+
+27
+00:01:06,479 --> 00:01:12,240
+annual return of 6.61%
+
+28
+00:01:09,200 --> 00:01:14,880
+volatility of 5.99%
+
+29
+00:01:12,240 --> 00:01:16,720
+and 60% reserve eligible weight. A
+
+30
+00:01:14,880 --> 00:01:19,759
+feasible core portfolio does not
+
+31
+00:01:16,720 --> 00:01:22,080
+override failed corporate evidence.
+
+32
+00:01:19,759 --> 00:01:23,920
+My action recommendation is do not
+
+33
+00:01:22,080 --> 00:01:26,799
+authorize a Tesla allocation at the
+
+34
+00:01:23,920 --> 00:01:29,280
+frozen valuation date. Retain Tesla on a
+
+35
+00:01:26,799 --> 00:01:32,159
+watch list. My system use recommendation
+
+36
+00:01:29,280 --> 00:01:33,680
+is defer live committee decision use.
+
+37
+00:01:32,159 --> 00:01:35,680
+These are separate recommendations
+
+38
+00:01:33,680 --> 00:01:37,759
+because a system can calculate correctly
+
+39
+00:01:35,680 --> 00:01:39,680
+and still lack the evidence required for
+
+40
+00:01:37,759 --> 00:01:41,920
+live deployment.
+
+41
+00:01:39,680 --> 00:01:44,159
+The locked changed-input test proves the
+
+42
+00:01:41,920 --> 00:01:46,000
+integration travels end to end. When I
+
+43
+00:01:44,159 --> 00:01:48,720
+lowered only the market reference price
+
+44
+00:01:46,000 --> 00:01:50,640
+to $15, the valuation guard passed and
+
+45
+00:01:48,720 --> 00:01:53,200
+the corporate component allowed a 5%
+
+46
+00:01:50,640 --> 00:01:56,479
+Tesla cap, but the lowest volatility
+
+47
+00:01:53,200 --> 00:01:58,799
+portfolio still selected 0% Tesla. The
+
+48
+00:01:56,479 --> 00:02:01,200
+conclusion is important. Eligibility is
+
+49
+00:01:58,799 --> 00:02:03,600
+a ceiling, not a trade order. The
+
+50
+00:02:01,200 --> 00:02:05,920
+committee must not treat a 5% cap as a
+
+51
+00:02:03,600 --> 00:02:07,280
+required allocation.
+
+52
+00:02:05,920 --> 00:02:09,200
+I would reverse or stop this
+
+53
+00:02:07,280 --> 00:02:11,280
+recommendation if the corporate downside
+
+54
+00:02:09,200 --> 00:02:14,080
+guard fails, the portfolio becomes
+
+55
+00:02:11,280 --> 00:02:16,480
+infeasible, source inputs become stale,
+
+56
+00:02:14,080 --> 00:02:19,200
+a validated high severity AI flag
+
+57
+00:02:16,480 --> 00:02:22,080
+requires review or implementation costs,
+
+58
+00:02:19,200 --> 00:02:24,239
+taxes, liquidity or turnover make the
+
+59
+00:02:22,080 --> 00:02:26,400
+portfolio infeasible. I would only
+
+60
+00:02:24,239 --> 00:02:28,400
+consider a non-funded pilot after adding
+
+61
+00:02:26,400 --> 00:02:30,640
+a dated Tesla price series and
+
+62
+00:02:28,400 --> 00:02:32,800
+correlations, implementation cost
+
+63
+00:02:30,640 --> 00:02:35,760
+assumptions, current source evidence,
+
+64
+00:02:32,800 --> 00:02:37,840
+and a fresh cold run. My committee ask
+
+65
+00:02:35,760 --> 00:02:40,720
+is to keep Tesla on a watch list and
+
+66
+00:02:37,840 --> 00:02:42,879
+defer live system use today. The system
+
+67
+00:02:40,720 --> 00:02:44,720
+is suitable for a non-funded pilot only
+
+68
+00:02:42,879 --> 00:02:48,080
+after the stated evidence gaps are
+
+69
+00:02:44,720 --> 00:02:48,080
+closed. Thank you.

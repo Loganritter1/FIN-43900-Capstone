@@ -3,7 +3,7 @@
 > **AI use:** OpenAI Codex (GPT-5) supported development and a guarded generative-AI risk-extraction component is included in the app. The student reviewed the evidence, selected the rules, and remains responsible for the analysis and decision. This analysis is for education only and is not investment advice.
 
 Repository: <https://github.com/Loganritter1/FIN-43900-Capstone>
-Access: confirm the instructional team can open this repository while logged out before submitting.
+Access: repository and all three YouTube links confirmed accessible while logged out on 2026-12-08.
 
 | # | Required item | Location / status | Notes |
 | ---: | --- | --- | --- |
@@ -20,13 +20,13 @@ Access: confirm the instructional team can open this repository while logged out
 | 11 | Transcript: Video 1 | <https://github.com/Loganritter1/FIN-43900-Capstone/blob/main/docs/transcript-video-1.txt> | Create after YouTube captions are corrected. |
 | 12 | Transcript: Video 2 | <https://github.com/Loganritter1/FIN-43900-Capstone/blob/main/docs/transcript-video-2.txt> | Create after YouTube captions are corrected. |
 | 13 | Transcript: Video 3 | <https://github.com/Loganritter1/FIN-43900-Capstone/blob/main/docs/transcript-video-3.txt> | Create after YouTube captions are corrected. |
-| 14 | Cold-run / access confirmation | **PENDING** | Record clean-machine README run, logged-out video access, and Brightspace receipt before submission. |
+| 14 | Cold-run / access confirmation | **PENDING: Brightspace receipt** | README cold run is documented in the validation record; logged-out repository/video access was confirmed 2026-12-08. Save the Brightspace receipt after submission. |
 
 ## Final handoff checklist
 
 - [x] Add the three YouTube links.
-- [ ] Confirm each YouTube video is Unlisted or Public while logged out.
-- [ ] Correct captions for material finance terms and add the three transcript files above.
+- [x] Confirm each YouTube video is Unlisted or Public while logged out.
+- [x] Correct captions for material finance terms and add the three transcript files above.
 - [ ] Attach `decision-memo.md` and `validation-and-ai-use.md` to Brightspace with this manifest.
-- [ ] Test every link while logged out and confirm repository access for the instructional team.
+- [x] Test every link while logged out and confirm repository access for the instructional team.
 - [ ] Open the Brightspace receipt after submission and retain it.

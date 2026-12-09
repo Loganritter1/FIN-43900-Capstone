@@ -1,156 +1,156 @@
 1
 00:00:00,320 --> 00:00:06,160
-I used OpenAI Codex, GPT-5, for development 
-support, and this system contains a guarded  
+I used OpenAI Codex, GPT-5, for development
+support, and this system contains a guarded
 
 2
 00:00:06,160 --> 00:00:10,960
-generative-AI risk-extraction component. 
-I reviewed the evidence and made the  
+generative-AI risk-extraction component.
+I reviewed the evidence and made the
 
 3
 00:00:10,960 --> 00:00:16,640
-analysis and decision myself. This is for 
+analysis and decision myself. This is for
 education only and is not investment advice.
 
 4
 00:00:16,640 --> 00:00:20,800
-This capstone is the Tesla-Informed 
-Meridian Decision System. It answers  
+This capstone is the Tesla-Informed
+Meridian Decision System. It answers
 
 5
 00:00:20,800 --> 00:00:23,840
-two committee questions: first, whether Tesla can  
+two committee questions: first, whether Tesla can
 
 6
 00:00:23,840 --> 00:00:28,960
-be included as a small satellite position in 
-the Meridian Foundation Reserve; and second,  
+be included as a small satellite position in
+the Meridian Foundation Reserve; and second,
 
 7
 00:00:28,960 --> 00:00:35,040
-whether the committee should approve, revise, 
+whether the committee should approve, revise,
 defer, or reject the system for decision use.
 
 8
 00:00:35,040 --> 00:00:40,720
-I did not build a third unrelated project. 
-I reused and repaired two earlier projects.  
+I did not build a third unrelated project.
+I reused and repaired two earlier projects.
 
 9
 00:00:40,720 --> 00:00:47,120
-Project 1 supplied the dated Tesla FCFF valuation 
-and downside analysis. Project 2 supplied the  
+Project 1 supplied the dated Tesla FCFF valuation
+and downside analysis. Project 2 supplied the
 
 10
 00:00:47,120 --> 00:00:52,560
-constrained Meridian reserve-portfolio engine. The 
-important integration is that the corporate result  
+constrained Meridian reserve-portfolio engine. The
+important integration is that the corporate result
 
 11
 00:00:52,560 --> 00:00:57,360
-becomes a portfolio input: if Tesla fails 
-the corporate guard, the portfolio engine  
+becomes a portfolio input: if Tesla fails
+the corporate guard, the portfolio engine
 
 12
 00:00:57,360 --> 00:01:04,320
-receives a zero percent TSLA cap. If it passes, 
+receives a zero percent TSLA cap. If it passes,
 TSLA can only be considered up to five percent.
 
 13
 00:01:04,320 --> 00:01:08,880
-The required generative-AI component 
-is intentionally narrow. It reads a  
+The required generative-AI component
+is intentionally narrow. It reads a
 
 14
 00:01:08,880 --> 00:01:14,480
-source-cited filing or management excerpt and 
-returns one structured risk label in JSON.  
+source-cited filing or management excerpt and
+returns one structured risk label in JSON.
 
 15
 00:01:14,480 --> 00:01:19,600
-My deterministic code cannot decide whether 
-text from a filing is about demand, margin,  
+My deterministic code cannot decide whether
+text from a filing is about demand, margin,
 
 16
 00:01:19,600 --> 00:01:22,640
-capital expenditure, liquidity, regulation,  
+capital expenditure, liquidity, regulation,
 
 17
 00:01:22,640 --> 00:01:28,880
-or competition. The AI can assist with that 
+or competition. The AI can assist with that
 extraction, but the response is guarded.
 
 18
 00:01:28,880 --> 00:01:32,000
-The app rejects output that is not valid JSON,  
+The app rejects output that is not valid JSON,
 
 19
 00:01:32,000 --> 00:01:37,280
-uses an unsupported label, lacks evidence, 
-or has a citation that does not match the  
+uses an unsupported label, lacks evidence,
+or has a citation that does not match the
 
 20
 00:01:37,280 --> 00:01:42,960
-source. A high-severity flag only creates 
-a review hold after an analyst confirms it.  
+source. A high-severity flag only creates
+a review hold after an analyst confirms it.
 
 21
 00:01:42,960 --> 00:01:49,360
-The AI cannot change the DCF, select 
+The AI cannot change the DCF, select
 an allocation, or authorize a trade.
 
 22
 00:01:49,360 --> 00:01:53,280
-I also documented a case where I 
-challenged the AI. Using Tesla's  
+I also documented a case where I
+challenged the AI. Using Tesla's
 
 23
 00:01:53,280 --> 00:01:58,800
-2025 Form 10-K discussion of expected 
-2026 capital expenditures above twenty  
+2025 Form 10-K discussion of expected
+2026 capital expenditures above twenty
 
 24
 00:01:58,800 --> 00:02:03,600
-billion dollars, the initial output labeled 
-the risk high severity. I reviewed the  
+billion dollars, the initial output labeled
+the risk high severity. I reviewed the
 
 25
 00:02:03,600 --> 00:02:07,760
-excerpt and concluded that it supports 
-elevated planned capital expenditures,  
+excerpt and concluded that it supports
+elevated planned capital expenditures,
 
 26
 00:02:07,760 --> 00:02:13,200
-but it does not establish financial distress or 
-a funding shortfall. I corrected the severity  
+but it does not establish financial distress or
+a funding shortfall. I corrected the severity
 
 27
 00:02:13,200 --> 00:02:18,800
-to medium. The final medium result passed the 
+to medium. The final medium result passed the
 validation guard and did not create a hold.
 
 28
 00:02:18,800 --> 00:02:24,880
-AI helped with development support and the bounded 
-text extraction. I selected the decision rules,  
+AI helped with development support and the bounded
+text extraction. I selected the decision rules,
 
 29
 00:02:24,880 --> 00:02:31,520
-the source evidence, the valuation inputs, and 
-the recommendation. The source ledger, tests,  
+the source evidence, the valuation inputs, and
+the recommendation. The source ledger, tests,
 
 30
 00:02:31,520 --> 00:02:35,680
-and locked changed-input record 
+and locked changed-input record
 make those choices reviewable.
 
 31
 00:02:35,680 --> 00:02:40,880
-The main design choice is that AI is a 
-constrained indicator, not an authority.  
+The main design choice is that AI is a
+constrained indicator, not an authority.
 
 32
 00:02:41,520 --> 00:02:45,600
-The financial analysis and final 
+The financial analysis and final
 committee decision remain mine.
